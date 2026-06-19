@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <title>สุ่มอาหาร</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="foodResult">
+    <div>กดปุ่มสุ่มเพื่อเลือกอาหารมื้อนี้ได้เลย!</div>
+</div>
+
+<div class="setting-container">
+    <div class="setting-row">
+        <label for="itemCountSelect">จำนวนเมนูที่แนะนำ: </label>
+        <select id="itemCountSelect">
+            <option value="1">1 เมนู</option>
+            <option value="2">2 เมนู</option>
+            <option value="3" selected>3 เมนู</option>//ค่าเริ่มต้นในการสุ่มอาหารเริ่มต้นที่3
+            <option value="4">4 เมนู</option>
+            <option value="5">5 เมนู</option>
+        </select>
+    </div>
+</div>
+
+<button id="randomBtn">สุ่มเมนูอาหาร</button>
+
+<div class="add-food">
+    <select id="categorySelect">
+        <option value="ไทย">ไทย</option>
+        <option value="จีน">จีน</option>
+        <option value="ญี่ปุ่น">ญี่ปุ่น</option>
+        <option value="อังกฤษ">อังกฤษ</option>
+    </select>
+    <input type="text" id="foodInput" placeholder="ชื่ออาหาร">สำหรับใส่อาหารที่ต้องการเพิ่มเข้าไปในเมนู
+    <button id="addBtn">เพิ่มเมนูอาหาร</button>
+</div>
+
+<p style="margin-top:20px;"> เลือกประเภทอาหาร :(สูงสุด 4 ประเภท / ไม่เลือกสุ่มอะไรก็ได้)</p>
+<div class="categories" id="categories"></div>
+
+<script src="app.js"></script>
+</body>
+</html>

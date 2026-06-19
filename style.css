@@ -1,0 +1,142 @@
+body {
+    padding: 20px;
+    background-color: #f5f7fb;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+/*กล่องแสดงผลการสุ่ม */
+#foodResult {
+    margin-bottom: 20px;
+    padding: 25px;
+    background-color: #ffffff;
+    border: 3px dashed #000000;
+    border-radius: 16px;
+    min-height: 100px;
+    font-size: 18px;
+    font-weight: bold;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+/*ผลลัพการสุ่มอาหาร*/
+#foodResult h3 {
+    margin-top: 0;
+    color: #2c3e50;
+    border-bottom: 2px solid #eee;
+    padding-bottom: 10px;
+}
+/*ช่องแสดงอันดับอาหารที่สุ่มได้*/
+.food-rank {
+    margin: 10px 0;
+    padding: 8px;
+    background: #f0eaea;
+    border-radius: 8px;
+    text-align: left;
+    padding-left: 20px;
+}
+/*ช่องแสดงอาหารที่สุ่มได้เปลี่ยนสีกับขนาด*/
+.food-rank span {
+    color: #0a0a0a;
+    font-size: 20px;
+}
+
+/* ส่วนตั้งค่าจำนวน */
+.setting-container {
+    background: white;
+    padding: 15px;
+    border-radius: 12px;
+    margin-bottom: 15px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+/*จัดการจัดตำแหน่งของจำนวนเมนูที่แนะนำและช่องกดเลือกตัวเลข*/
+.setting-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-weight: bold;
+}
+/*จัดการจัดตำแหน่งของจำนวนเมนูที่แนะนำและช่องกดเลือกตัวเลข*/
+.setting-row select {
+    padding: 8px 15px;
+    font-size: 15px;
+    border-radius: 8px;
+    border: 2px solid #ddd;
+}
+
+/*ปุ่มสุ่มหลักปุ่มสุ่มเมนูอาหาร*/
+#randomBtn {
+    padding: 14px 24px;
+    font-size: 18px;
+    background-color: #6b6bff;
+    color: white;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    font-weight: bold;
+    width: 100%;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 15px rgba(255, 107, 107, 0.3);
+    transition: transform 0.1s;
+}
+/*ระยะเวลาในการสุ่ม*/
+#randomBtn:active {
+    transform: scale(0.98);
+}
+#randomBtn:disabled {
+    background-color: #ccc;
+    box-shadow: none;
+    cursor: not-allowed;
+}
+
+/*กล่องรวมกลุ่มปุ่มเลือกประเภทอาหาร*/
+.categories {
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+    flex-wrap: wrap;
+}
+/*ช่องเลือกประเภทอาหารกล่องที่เลือกประเภทอาหาร*/
+.categoryBtn {
+    padding: 10px 18px;
+    font-size: 15px;
+    border: 2px solid #101010;
+    background-color: white;
+    color: #555;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+/*แก้ประเภทอาหารที่เลือกเวลากดปุ่มเลือกช่องแสดงผลการเลือก*/
+.categoryBtn.active {
+    background-color: #ff6b6b;
+    color: white;
+    border-color: #f71313;
+    box-shadow: 0 4px 10px rgba(255, 107, 107, 0.2);
+}
+
+/*โซนเพิ่มอาหารแาหารทั้งหมด */
+.add-food {
+    display: flex;
+    gap: 8px;
+    margin-top: 20px;
+    background: #ffffff;
+    padding: 12px;
+    border-radius: 12px;
+}
+/*แก้ไขช่องเลือกประเภทอาหารที่ต้องการจะเพิ่ม*/
+.add-food select, .add-food input, .add-food button {
+    padding: 10px;
+    font-size: 14px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+/*แก้ไขปุ่มเพิ่มเมนูอาหาร*/
+.add-food button {
+    background-color: #4a90e2;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+
+
